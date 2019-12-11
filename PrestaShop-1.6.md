@@ -5,7 +5,7 @@ This manual is for the installation, configuration and the use of the payment mo
 
 System requirements:
 * PHP 7.1 or greater, refer to https://www.php.net/downloads.php 
-*	Download PrestaShop1.6 from https://www.prestashop.com/en/previous-versions and install it
+*	Download PrestaShop 1.6 from https://www.prestashop.com/en/previous-versions and install it
 * 	MySQL 5.6 or greater (or MariaDB 10 or greater)
 * 	BOIPA Payments Merchant ID / password
 * 	BOIPA Payments payment plugin distribution package: download the code as a zip file, unzip it, create a new folder called "boipa", copy the extracted files to the eservice folder and zip it to create "boipa.zip".
