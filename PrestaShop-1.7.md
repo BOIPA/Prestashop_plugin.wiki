@@ -9,7 +9,7 @@ System requirements:
 *	Download PrestaShop 1.7 from https://www.prestashop.com/en/previous-versions and install it
 * 	MySQL 5.6 or greater (or MariaDB 10 or greater)
 * 	BOIPA Payments Merchant ID / password
-* 	BOIPA Payments plugin distribution package: download the code as a zip file, unzip it, create a new folder called "boipa", copy the extracted files to the boipa folder and zip it to create "boipa.zip",** otherwise you will run into an error saying "This file does not seem to be a valid module zip [Exception 0]."**
+* 	BOIPA Payments plugin distribution package: download the code as a zip file, unzip it, create a new folder called "boipa", copy the extracted files to the boipa folder and zip it to create "boipa.zip", ** otherwise you will run into an error saying "This file does not seem to be a valid module zip [Exception 0]." **
 
 Before we dive into installation part, we have the below assumptions:
 * You have installed PHP and PrestaShop 1.7 properly
